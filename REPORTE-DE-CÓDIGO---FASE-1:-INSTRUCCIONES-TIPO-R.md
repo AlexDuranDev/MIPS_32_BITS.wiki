@@ -12,3 +12,7 @@ bits de control:
 
 ![ALU](https://user-images.githubusercontent.com/64850621/81612504-8f840380-93a2-11ea-8d85-3cd952f1f98f.jpg)
 
+
+![Instrucciones-Formato](https://user-images.githubusercontent.com/64850621/81613246-b989f580-93a3-11ea-80ef-2b6fdaf0894a.jpg)
+
+
