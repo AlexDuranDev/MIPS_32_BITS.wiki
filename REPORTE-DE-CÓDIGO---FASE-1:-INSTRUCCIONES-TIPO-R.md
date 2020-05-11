@@ -14,7 +14,7 @@ bits de control:
 
 En la siguiente tabla se observa el conjunto de combinaciones de las señales de
 entrada formadas por los 2 bits que conforman la señal de ALUOp y los 6 bits del
-código de función. 
+Funct. 
 
 ![Instrucciones-Formato](https://user-images.githubusercontent.com/64850621/81613246-b989f580-93a3-11ea-80ef-2b6fdaf0894a.jpg)
 
