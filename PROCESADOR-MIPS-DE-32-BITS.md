@@ -46,7 +46,8 @@ A los campos MIPS se les da una serie de nombres para su rápida identificación
 
 •	Funct: Se le denomina código de función.
 
-![eeeeeee](https://user-images.githubusercontent.com/64851227/81527641-70dd2880-9320-11ea-9a82-a4e64c23b93d.png)
+![Formato_de_instrucciones_bits](https://user-images.githubusercontent.com/64851227/81529281-2c538c00-9324-11ea-9e5e-204ade42d187.png)
+
 
 MIPS I tiene instrucciones que cargar y almacenar bytes de 8 bits, 16 bits medias palabras, y las palabras de 32 bits. Sólo un modo de direccionamiento es compatible: base + desplazamiento. Desde MIPS I es una arquitectura de 32 bits, las cantidades de carga menos de 32 bits de requiere el dato a ser o bien con signo o cero extendido a 32 bits.
 
@@ -54,11 +55,44 @@ MIPS I tiene instrucciones que cargar y almacenar bytes de 8 bits, 16 bits media
 
 El tipo de formato de las instrucciones aritméticas y lógicas es de tipo R y el número de operandos en una operación de este tipo es siempre tres. Estos operandos son siempre registros, el modo de direccionamiento empleado es de registro. 
 
-![ddddddddd](https://user-images.githubusercontent.com/64851227/81527878-f95bc900-9320-11ea-9472-fa3af59c2051.png)
+![ddddddddd](https://user-images.githubusercontent.com/64851227/81528365-2066ca80-9322-11ea-93a5-795acebcca54.png)
+
 Operaciones aritmeticas de suma y resta respectivamente. 
 
 ### Instrucciones de salto condicional:
 
 La toma de decisiones en lenguajes de programacion comunmente se representa usando la sentencia if (si condicional). El lenguaje ensamblador del MIPS incluye estas instrucciones, y son de tipo inmediato (I). 
+
+![eeeeeee](https://user-images.githubusercontent.com/64851227/81528428-47bd9780-9322-11ea-9585-7f53cf7b1a6c.png)
+
+La primera es la estructura de la instrucción “slt” y la segunda es la estructura de la instrucción slt en modo inmediato (slti).
+
+### Instrucciones de bifurcación (salto incondicional) :
+
+Una bifurcación es un salto incondicional, es decir, la instrucción hace que la maquina siga siempre este salto. Para diferenciar este salto con el condicional, el nombre que recibe esta instrucción es “jump” (tipo J). Puede verse como un switch case en programación.
+![jjjjjjjjj](https://user-images.githubusercontent.com/64851227/81528471-6459cf80-9322-11ea-87e5-d5f678523013.png)
+
+
+***
+### _ALU_
+
+MIPS I tiene instrucciones para realizar sumas y restas (operaciones aritméticas). Estas instrucciones se abastecen a partir de dos operandos GPRS (rs y rt), y escribe el resultado a un tercer GPR (rd).
+MIPS tiene instrucciones para llevar a cabo bit a bit las operaciones lógicas; AND, OR, XOR, y NOR.
+
+![](https://carlos-luna.github.io/tecnologias-de-las-computadoras/img/cont/alu.gif)
+
+***
+
+### _SALTO Y BRANCH_
+Branch (o ramificación) es la acción de la ejecución de una secuencia de instrucción diferente como resultado de la ejecución de una instrucción de bifurcación. Instrucciones de ramificación se utilizan para implementar el control de flujo en los bucles de programa y condicionales (es decir, la ejecución de una secuencia particular de instrucciones sólo si se cumplen ciertas condiciones).
+Podría decirse que la instrucción de ramificación puede ser un salto incondicional, en la que se ejecuta una secuencia de instrucciones diferente a la que se encontraba, todo esto para dar prioridad a otra serie de acciones para que se lleven a cabo antes que otras. 
+
+_Mecánicamente, una instrucción de salto puede cambiar el contador de programa (PC) de una CPU ._
+
+Cuando una rama se toma , el contador de programa de la CPU se establece en el argumento de la instrucción de salto. Por lo tanto, la siguiente instrucción se convierte en la instrucción en esa dirección en la memoria . Por lo tanto, el flujo de control se queda como está.
+Cuando una rama no se toma , el contador del programa de la CPU no se ha modificado. Por lo tanto, la siguiente instrucción ejecutada es la instrucción después de la instrucción de salto. Por lo tanto, el flujo de control se modifica.
+![Instrucciones_FPU](https://user-images.githubusercontent.com/64851227/81529509-966c3100-9324-11ea-9558-803eab22e233.png)
+
+
 
 
