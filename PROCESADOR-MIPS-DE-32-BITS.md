@@ -13,5 +13,20 @@ Las instrucciones son más sencillas de implementar en la propia CPU, ocupan men
 
 Gracias a esto la unidad de control, que es la encargada de gestionar que los bloques funcionales como la unidad aritmética lógica o la de punto flotante realicen su función, puede ser más sencilla que con otras arquitecturas. Esto permite obtener más espacio dentro del propio chip para otros elementos. 
 
+Se suelen añadir así una mayor cantidad de registros que permiten tener más datos de forma interna en la CPU lo cual lleva a trabajar en ciertas ocasiones de forma más eficiente.
+
 ![MIPS-LOGO](https://user-images.githubusercontent.com/64850245/81525965-f01c2d80-931b-11ea-8d59-199fb7547e9e.png)
+
+Originalmente, MIPS fue diseñado para la computación de propósito general, y durante los años 1980 y 1990, los procesadores MIPS para personales , estaciones de trabajo y servidores de ordenadores fueron utilizados por muchas empresas como Digital Equipment Corporation , MIPS Computer Systems , NEC , etc.
+
+Durante la década de 1990, MIPS se convirtieron en una presencia importante en el mercado de los procesadores embebidos, y por la década de 2000, la mayoría de los procesadores MIPS eran para estas aplicaciones. En el mediados y finales de los años 1990, se estima que una de cada tres microprocesadores RISC producido era un procesador MIPS.
+
+La primera versión de la arquitectura MIPS fue diseñado por MIPS Computer Systems por su R2000 microprocesador, la primera implementación MIPS, llamada MIPS I, esto para diferenciarla de las posibles siguientes versiones.
+
+
+## CARACTERISTICAS****
+
+
+
+
 
