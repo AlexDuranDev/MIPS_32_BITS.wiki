@@ -35,8 +35,4 @@ He aquí una prueba del funcionamiento:
 ### Unidad de control
 Este módulo es de suma importancia y está ligado a los buffers. Recibe el OP code de la instrucción, según sea el caso distinguirá entre las instrucciones de tipo R, tipo I y tipo J. Los valores de RegDat, ALUOp, ALUSrc, Branch, MemRead, MemWrite, RegWrite y el MemtoReg dependen del tipo de instrucción que sea. Como el enfoque de esta actividad son las instrucciones tipo R, los valores que se asignan a los campos anteriores son los siguientes:
 
-
-
-
-
-
+![Valores de la unidad de control](https://user-images.githubusercontent.com/64850245/81621814-03c7a280-93b5-11ea-8ecd-d6704822f676.png)
