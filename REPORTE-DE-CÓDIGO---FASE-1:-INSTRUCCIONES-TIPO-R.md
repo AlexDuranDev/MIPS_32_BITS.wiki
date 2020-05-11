@@ -7,3 +7,5 @@ El modelo en el cual nos basaremos para llevar a cabo esta fase es la siguiente 
 
 ## DESARROLLO:
 ### **El Control de la ALU**
+La ALU de nuestro MIPS define las siguientes combinaciones de 4
+bits de control: 
