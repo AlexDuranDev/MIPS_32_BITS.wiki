@@ -23,10 +23,28 @@ Durante la década de 1990, MIPS se convirtieron en una presencia importante en 
 
 La primera versión de la arquitectura MIPS fue diseñado por MIPS Computer Systems por su R2000 microprocesador, la primera implementación MIPS, llamada MIPS I, esto para diferenciarla de las posibles siguientes versiones.
 
+***
 
-## CARACTERISTICAS****
 
+##                               **CARACTERISTICAS**
+MIPS es una arquitectura de carga / almacenamiento (también conocido como una arquitectura de registro-registro); a excepción de las instrucciones de carga / almacenamiento utilizados para acceder a la memoria , todas las instrucciones operan en los registros.
+MIPS I tiene treinta y dos registros de propósito general de 32 bits.
 
+###                                 _INSTRUCCIONES_
+
+Las instrucciones se dividen en tres tipos: R, I y J. Cada instrucción comienza con un código de operación de 6 bits. Además del código de operación, las instrucciones de tipo R especifican tres registros, un campo de cantidad de desplazamiento, y un campo de función; instrucciones de tipo I especifican dos registros y un valor inmediato de 16 bits; instrucciones de tipo J siguen el código de operación con un objetivo de salto de 26 bits.
+A los campos MIPS se les da una serie de nombres para su rápida identificación:
+•	Op: Operación básica de la instrucción, tradicionalmente llamada código de operación.
+
+•	Rs: Primer registro operando fuente.
+
+•	Rt: Segundo registro operando fuente.
+
+•	Rd: Registro operando destino, donde se almacena el resultado de la operación.
+
+•	Shamt: Tamaño de desplazamiento (shift amount).
+
+•	Funct: Se le denomina código de función.
 
 
 
