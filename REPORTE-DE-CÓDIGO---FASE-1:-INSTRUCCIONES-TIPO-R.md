@@ -1,3 +1,5 @@
+
+***
 ## OBJETIVO:
 El objetivo de esta fase es lograr implementar los módulos del MIPS necesarios para poder llevar a cabo la ejecución de las instrucciones de Tipo R.
 
@@ -6,6 +8,10 @@ Algunos de los elementos a implementar son similares a los vistos en actividades
 El modelo en el cual nos basaremos para llevar a cabo esta fase es la siguiente imagen: ![Fase 1 - Diagrama de bloques](https://user-images.githubusercontent.com/64850245/81600688-a1a87680-938f-11ea-8e2f-40bc7995e113.png)
 
 ## DESARROLLO:
+### **Instrucciones que el MIPS soportará:**
+
+--Aqui va la tabla de todas las instrucciones que el MIPS podrá ejecutar.
+
 ### **El Control de la ALU**
 La ALU de nuestro MIPS define las siguientes combinaciones de 4
 bits de control: 
@@ -17,5 +23,20 @@ entrada formadas por los 2 bits que conforman la señal de ALUOp y los 6 bits de
 Funct. 
 
 ![Instrucciones-Formato](https://user-images.githubusercontent.com/64850621/81614085-23ef6580-93a5-11ea-9b65-18e43eb46890.jpg)
+
+### **Módulos necesarios para la Fase 1**
+#### Sign Extended (Extensión de signo)
+Este apartado del MIPS es el encargado de recibir los primeros 16 bits de nuestra instrucción. Tomando estos bits evalúa el valor del bit más significativo (0 ó 1), si este es 1, se le concatenarán otros 16 1's del lado izquierdo; en caso contrario, serán 16 0's los que se concatenarán.
+
+He aquí una prueba del funcionamiento:
+
+--Imagen del test bench del Sign Extended
+
+### Unidad de control
+Este módulo es de suma importancia y está ligado a los buffers. Recibe el OP code de la instrucción, según sea el caso distinguirá entre las instrucciones de tipo R, tipo I y tipo J. Los valores de RegDat, ALUOp, ALUSrc, Branch, MemRead, MemWrite, RegWrite y el MemtoReg dependen del tipo de instrucción que sea. Como el enfoque de esta actividad son las instrucciones tipo R, los valores que se asignan a los campos anteriores son los siguientes:
+
+
+
+
 
 
