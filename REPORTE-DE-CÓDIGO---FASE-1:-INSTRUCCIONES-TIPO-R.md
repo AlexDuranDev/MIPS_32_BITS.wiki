@@ -10,4 +10,4 @@ El modelo en el cual nos basaremos para llevar a cabo esta fase es la siguiente 
 La ALU de nuestro MIPS define las siguientes combinaciones de 4
 bits de control: 
 
-   ![ALU-Tabla](https://user-images.githubusercontent.com/64850621/81611854-69119880-93a1-11ea-8500-326d080779cc.jpg)
+   ![ALU](https://user-images.githubusercontent.com/64850621/81612320-43d15a00-93a2-11ea-8945-19fff3e6758b.jpg)
