@@ -46,5 +46,19 @@ A los campos MIPS se les da una serie de nombres para su rápida identificación
 
 •	Funct: Se le denomina código de función.
 
+![eeeeeee](https://user-images.githubusercontent.com/64851227/81527641-70dd2880-9320-11ea-9a82-a4e64c23b93d.png)
+
+MIPS I tiene instrucciones que cargar y almacenar bytes de 8 bits, 16 bits medias palabras, y las palabras de 32 bits. Sólo un modo de direccionamiento es compatible: base + desplazamiento. Desde MIPS I es una arquitectura de 32 bits, las cantidades de carga menos de 32 bits de requiere el dato a ser o bien con signo o cero extendido a 32 bits.
+
+### Instrucciones aritmético-lógicas:
+
+El tipo de formato de las instrucciones aritméticas y lógicas es de tipo R y el número de operandos en una operación de este tipo es siempre tres. Estos operandos son siempre registros, el modo de direccionamiento empleado es de registro. 
+
+![ddddddddd](https://user-images.githubusercontent.com/64851227/81527878-f95bc900-9320-11ea-9472-fa3af59c2051.png)
+Operaciones aritmeticas de suma y resta respectivamente. 
+
+### Instrucciones de salto condicional:
+
+La toma de decisiones en lenguajes de programacion comunmente se representa usando la sentencia if (si condicional). El lenguaje ensamblador del MIPS incluye estas instrucciones, y son de tipo inmediato (I). 
 
 
