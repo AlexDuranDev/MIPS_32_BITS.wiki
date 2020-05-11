@@ -13,5 +13,5 @@ Las instrucciones son más sencillas de implementar en la propia CPU, ocupan men
 
 Gracias a esto la unidad de control, que es la encargada de gestionar que los bloques funcionales como la unidad aritmética lógica o la de punto flotante realicen su función, puede ser más sencilla que con otras arquitecturas. Esto permite obtener más espacio dentro del propio chip para otros elementos. 
 
-### Logo de MIPS
 ![MIPS-LOGO](https://user-images.githubusercontent.com/64850245/81525965-f01c2d80-931b-11ea-8d59-199fb7547e9e.png)
+
