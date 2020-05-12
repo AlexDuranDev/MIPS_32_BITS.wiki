@@ -9,7 +9,7 @@ El modelo en el cual nos basaremos para llevar a cabo esta fase es la siguiente 
 ## DESARROLLO
 ### **Instrucciones que el MIPS soportará:**
 
-
+![Formato instrucciones](https://user-images.githubusercontent.com/64850621/81621233-83547200-93b3-11ea-9c7a-bdfa92c326f6.jpg)
 
 ### **El Control de la ALU**
 La ALU de nuestro MIPS define las siguientes combinaciones de 4
@@ -31,7 +31,20 @@ He aquí una prueba del funcionamiento:
 
 --Imagen del test bench del Sign Extended
 
-### Unidad de control
+#### Unidad de control
 Este módulo es de suma importancia y está ligado a los buffers. Recibe el OP code de la instrucción, según sea el caso distinguirá entre las instrucciones de tipo R, tipo I y tipo J. Los valores de RegDat, ALUOp, ALUSrc, Branch, MemRead, MemWrite, RegWrite y el MemtoReg dependen del tipo de instrucción que sea. Como el enfoque de esta actividad son las instrucciones tipo R, los valores que se asignan a los campos anteriores son los siguientes:
 
 ![Valores de la unidad de control](https://user-images.githubusercontent.com/64850245/81621814-03c7a280-93b5-11ea-8ecd-d6704822f676.png)
+
+#### Shift left
+Se encarga de recorrer 2 bits el número que recibe, esto para poder controlar que los números subsecuentes sean múltiplos de 4, ya que este valor corresponderá al número de alguna instrucción.
+
+#### Sumador resultado
+Este módulo se conecta directamente con el shift left, se suma el valor que se acarrea desde del sumador +4 del ciclo fetch con el valor emergente del shift left, el resultado será la siguiente instrucción a realizar.
+
+#### Memoria de datos
+A pesar de que las instrucciones tipo R no tienen cabida en la memoria de datos, se decidió implementarla de una vez. Aquí se almacena la información que proviene de la ALU para su posterior uso.
+
+### Pruebas del funcionamiento de la primera fase:
+Una vez realizados los módulos necesarios para llevar a cabo la ejecución de las instrucciones tipo R. Se procedió a verificar que las conexiones entre los módulos estuvieran bien y que nuestro MIPS fuera capaz de ejecutar algunas operaciones de este tipo.
+
