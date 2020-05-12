@@ -98,10 +98,10 @@ endmodule
 ```
 Cada instrucción tarda 20ns en ser ejecutada y se agregan los 80ns que tarda en comenzar a guardar datos en el banco de registros, dando un total de 240ns. Aquí esta la simulación wave del módulo principal:
 
-![Wave - Tipo R](https://user-images.githubusercontent.com/64850245/81629610-2794e380-93c9-11ea-8790-89f1eba9e956.png)
+![Wave - Tipo R](https://user-images.githubusercontent.com/64850245/81643545-6a67b300-93eb-11ea-9413-b092f58bc5a1.png)
 
 Captura del banco de registros después de la ejecución de las instrucciones:
 
-![Wave - Tipo R](https://user-images.githubusercontent.com/64850245/81643545-6a67b300-93eb-11ea-9413-b092f58bc5a1.png)
+
 
 _Se puede observar cómo los datos de la tabla de resultados esperados coinciden con la imagen del banco de registros anterior_
