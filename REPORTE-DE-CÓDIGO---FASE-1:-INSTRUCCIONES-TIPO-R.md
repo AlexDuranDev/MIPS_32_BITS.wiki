@@ -90,5 +90,5 @@ endmodule ```
 
 Cada instrucción tarda 40 ns en ser ejecutada (10ns por Buffer). Aquí esta la simulación wave del módulo principal:
 
-
+![Simulacion wave - Tipo R]https://user-images.githubusercontent.com/64850245/81629610-2794e380-93c9-11ea-8790-89f1eba9e956.png
 
