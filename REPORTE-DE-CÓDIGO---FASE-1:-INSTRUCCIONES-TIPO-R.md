@@ -42,6 +42,7 @@ Se encarga de recorrer 2 bits el número que recibe, esto para poder controlar q
 #### Mux
 Este módulo es básicamente un multiplexor que tiene 2 entradas por ejemplo A y B de la cuál dependiendo de la entrada del selector 1 o 0 solo seleccionara una y esta será su salida.
 
+![Mux](https://user-images.githubusercontent.com/64850621/81632468-fbc92c00-93cf-11ea-8c88-8892190e9f60.png)
 
 #### Sumador resultado
 Este módulo se conecta directamente con el shift left, se suma el valor que se acarrea desde del sumador +4 del ciclo fetch con el valor emergente del shift left, el resultado será la siguiente instrucción a realizar.
