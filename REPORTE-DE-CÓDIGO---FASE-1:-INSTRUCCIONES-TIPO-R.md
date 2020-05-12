@@ -102,6 +102,6 @@ Cada instrucción tarda 20ns en ser ejecutada y se agregan los 80ns que tarda en
 
 Captura del banco de registros después de la ejecución de las instrucciones:
 
-![Banco Registros - Tipo R](https://user-images.githubusercontent.com/64850245/81630865-48126d00-93cc-11ea-990a-1ab49a16e38a.png)
+![Wave - Tipo R](https://user-images.githubusercontent.com/64850245/81643545-6a67b300-93eb-11ea-9413-b092f58bc5a1.png)
 
 _Se puede observar cómo los datos de la tabla de resultados esperados coinciden con la imagen del banco de registros anterior_
