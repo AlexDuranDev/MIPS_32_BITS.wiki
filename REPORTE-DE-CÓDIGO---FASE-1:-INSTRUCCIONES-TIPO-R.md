@@ -48,3 +48,47 @@ A pesar de que las instrucciones tipo R no tienen cabida en la memoria de datos,
 ### Pruebas del funcionamiento de la primera fase:
 Una vez realizados los módulos necesarios para llevar a cabo la ejecución de las instrucciones tipo R. Se procedió a verificar que las conexiones entre los módulos estuvieran bien y que nuestro MIPS fuera capaz de ejecutar algunas operaciones de este tipo.
 
+Se realizarán las siguientes 6 operaciones:
+* Add $1, $2, $20
+* Sub $5, $4, $21
+* And $8, $4, $24
+* Or $10, $10, $25
+* Slt $5, $10, $26
+* Nop $0, $0, $0
+
+Se esperan los siguientes resultados:
+
+|Registro |  Valor  | Instrucción|
+|---------|---------|------------|
+|      20 |	 3  |	 SUM     |
+|      21 |	 1  |	 SUB     |
+|      24 |	 0  |  	 AND     |
+|      25 |	10  |     OR     |
+|      26 |	 1  |	 SLT     |
+|       0 |      0  |    NOP     |
+
+Test Bench del módulo principal:
+
+````timescale 1ns/1ns
+module MIPS_32_BITS_TB();
+reg clk = 1;
+MIPS_32_BITS DUV(
+	.clk(clk)
+);
+always #10 clk = !clk;
+initial
+	begin		
+		#40;
+		#40;
+                #40;
+                #40;
+		#40;
+                #40;
+		$stop;		
+	end
+endmodule ```
+
+Cada instrucción tarda 40 ns en ser ejecutada (10ns por Buffer). Aquí esta la simulación wave del módulo principal:
+
+
+
