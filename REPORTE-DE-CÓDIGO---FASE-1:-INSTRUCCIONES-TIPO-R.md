@@ -85,17 +85,18 @@ MIPS_32_BITS DUV(
 always #10 clk = !clk;
 initial
 	begin		
-		#40;
-		#40;
-                #40;
-                #40;
-		#40;
-                #40;
+		#80;
+                #20;
+                #20;
+                #20;
+                #20;
+                #20;
+                #20;
 		$stop;		
 	end
 endmodule 
 ```
-Cada instrucción tarda 40 ns en ser ejecutada (10ns por Buffer). Aquí esta la simulación wave del módulo principal:
+Cada instrucción tarda 20ns en ser ejecutada y se agregan los 80ns que tarda en comenzar a guardar datos en el banco de registros. Aquí esta la simulación wave del módulo principal:
 
 ![Wave - Tipo R](https://user-images.githubusercontent.com/64850245/81629610-2794e380-93c9-11ea-8790-89f1eba9e956.png)
 
