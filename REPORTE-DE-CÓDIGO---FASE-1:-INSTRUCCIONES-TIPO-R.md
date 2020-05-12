@@ -39,6 +39,10 @@ Este módulo es de suma importancia y está ligado a los buffers. Recibe el OP c
 #### Shift left
 Se encarga de recorrer 2 bits el número que recibe, esto para poder controlar que los números subsecuentes sean múltiplos de 4, ya que este valor corresponderá al número de alguna instrucción.
 
+#### Mux
+Este módulo es básicamente un multiplexor que tiene 2 entradas por ejemplo A y B de la cuál dependiendo de la entrada del selector 1 o 0 solo seleccionara una y esta será su salida.
+
+
 #### Sumador resultado
 Este módulo se conecta directamente con el shift left, se suma el valor que se acarrea desde del sumador +4 del ciclo fetch con el valor emergente del shift left, el resultado será la siguiente instrucción a realizar.
 
