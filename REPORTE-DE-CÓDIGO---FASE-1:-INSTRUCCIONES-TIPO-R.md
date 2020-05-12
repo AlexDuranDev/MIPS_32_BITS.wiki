@@ -94,3 +94,5 @@ Cada instrucción tarda 40 ns en ser ejecutada (10ns por Buffer). Aquí esta la 
 
 Captura del banco de registros después de la ejecución de las instrucciones:
 
+![Banco Registros - Tipo R](https://user-images.githubusercontent.com/64850245/81630865-48126d00-93cc-11ea-990a-1ab49a16e38a.png)
+
