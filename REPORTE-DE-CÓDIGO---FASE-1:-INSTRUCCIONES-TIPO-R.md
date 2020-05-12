@@ -39,7 +39,7 @@ Este módulo es de suma importancia y está ligado a los buffers. Recibe el OP c
 #### Shift left
 Se encarga de recorrer 2 bits el número que recibe, esto para poder controlar que los números subsecuentes sean múltiplos de 4, ya que este valor corresponderá al número de alguna instrucción.
 
-https://github.com/AlexDominguez18/MIPS_32_BITS/issues/12#issue-616317160
+![Shift Left](https://user-images.githubusercontent.com/64850621/81632964-28ca0e80-93d1-11ea-9e12-8fffb09dd0b2.png)
 
 #### Mux
 Este módulo es básicamente un multiplexor que tiene 2 entradas por ejemplo A y B de la cuál dependiendo de la entrada del selector 1 o 0 solo seleccionara una y esta será su salida.
