@@ -96,3 +96,4 @@ Captura del banco de registros después de la ejecución de las instrucciones:
 
 ![Banco Registros - Tipo R](https://user-images.githubusercontent.com/64850245/81630865-48126d00-93cc-11ea-990a-1ab49a16e38a.png)
 
+_Se puede observar cómo los datos de la tabla de resultados esperados coinciden con la imagen del banco de registros anterior_
