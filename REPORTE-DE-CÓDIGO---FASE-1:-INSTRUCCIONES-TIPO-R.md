@@ -29,7 +29,7 @@ Este apartado del MIPS es el encargado de recibir los primeros 16 bits de nuestr
 
 He aquí una prueba del funcionamiento:
 
---Imagen del test bench del Sign Extended
+![Sign Extended](https://user-images.githubusercontent.com/64850621/81633491-814ddb80-93d2-11ea-9aa9-aecbcb8b0663.png)
 
 #### Unidad de control
 Este módulo es de suma importancia y está ligado a los buffers. Recibe el OP code de la instrucción, según sea el caso distinguirá entre las instrucciones de tipo R, tipo I y tipo J. Los valores de RegDat, ALUOp, ALUSrc, Branch, MemRead, MemWrite, RegWrite y el MemtoReg dependen del tipo de instrucción que sea. Como el enfoque de esta actividad son las instrucciones tipo R, los valores que se asignan a los campos anteriores son los siguientes:
