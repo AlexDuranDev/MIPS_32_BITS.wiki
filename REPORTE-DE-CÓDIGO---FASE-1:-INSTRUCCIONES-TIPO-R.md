@@ -69,7 +69,7 @@ Se esperan los siguientes resultados:
 
 Test Bench del módulo principal:
 
-````timescale 1ns/1ns
+``` timescale 1ns/1ns
 module MIPS_32_BITS_TB();
 reg clk = 1;
 MIPS_32_BITS DUV(
@@ -86,8 +86,7 @@ initial
                 #40;
 		$stop;		
 	end
-endmodule ```
-
+endmodule 
+```
 Cada instrucción tarda 40 ns en ser ejecutada (10ns por Buffer). Aquí esta la simulación wave del módulo principal:
-
 ![Wave - Tipo R](https://user-images.githubusercontent.com/64850245/81629610-2794e380-93c9-11ea-8790-89f1eba9e956.png)
