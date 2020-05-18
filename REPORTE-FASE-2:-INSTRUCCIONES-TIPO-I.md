@@ -23,7 +23,8 @@ _Las desventajas principales son que el valor del dato es constante y el rango d
 
 ## INSTRUCCIONES
 
-_**Tipo R**_
+### Tipo R
+
 
 **Add** : Lo que hace esta instrucción es que al valor de la palabra _rt_ se agrega el valor de _rs_ produciendo un resultado que se guarda en _rd_. 
 
@@ -75,5 +76,66 @@ _Nor $rd, $rs, $rt._
 En el lenguaje ensamblador "Nop" es utilizado para denotar no operación. 
 
 _Nop_
+
+***
+
+### Tipo I
+
+
+**Addi** : Add inmediata. Añade una palabra inmediata. El valor _inmediato_ con signo se suma al valor de _rs_ para producir un resultado que se coloca en _rd_ (siempre y cuando la suma no se desborde). 
+
+_Addi $rt, $rs, $inmediate._
+
+**Ori** : Or inmediata. El valor _inmediato_ es cero extendido a la izquierda y combinado con el contenido de _rs_ en un una operación lógica a bit Or. El resultado se coloca en _rt_. 
+
+_Ori $rt, $rs, $inmediate._
+
+**Andi** : And inmediata. El valor _inmediato_ es cero extendido a la izquierda y combinado con el contenido de _rs_ en una operación lógica a bit And. El resultado se coloca en _rt_. 
+
+_Andi $rt, $rs, $inmediate._
+
+**Lw** : Esta instrucción carga una palabra con signo de la memoria. 
+El contenido de la palabra en el lugar de memoria especificado por la dirección se obtiene, se extiende hasta la longitud de registro del GPR si es necesario, y se coloca en _rt_. 
+
+_Lw $rt, $offset._
+
+
+**Slti** : Es slt inmediata. Compara el contenido de _rs_ y de _inmediato_ y registra el resultado de la comparacion en _rt_. Si rs es menor a inmediato el resultado es 1 (verdadero) de lo contrario es 0 (falso).
+
+_Slti $rt, $rs, $inmediate._
+
+**Beq** : Esta es también una instrucción de comparación. Branch on equal BEQ. 
+Se añade un _offset_ de 18 bits (el campo de offset de 16 bits desplazado a la izquierda 2 bits) a la dirección de la instrucción que sigue a la rama (no la rama misma), para formar una dirección de destino efectiva con el PC.
+**Si el contenido de _rs_ y _rt_ es igual**, se bifurca a la dirección de destino efectiva.
+
+_Beq $rt, $offset._
+
+**Bgtz** : Similar a Beq. Se añade un _offset_ de 18 bits (el campo de desplazamiento de 16 bits se desplaza a la izquierda 2 bits) a la dirección de la instrucción que sigue a la rama (no la rama misma), para formar una dirección de destino efectiva relacionada con el PC. **Si el contenido de _rs_ es mayor a cero**, se bifurca a la dirección de destino efectiva.
+
+_Bgtz $rt, $offset._
+
+**Bne** : Branch on not equal. Se añade un _offset_ de 18 bits (el campo de desplazamiento de 16 bits se desplaza a la izquierda 2 bits) a la dirección de la instrucción que sigue a la rama (no la rama misma), para formar una dirección de destino efectiva relacionada con el PC. **Si el contenido de _rs_ y _rt_ no es igual**, se bifurca a la dirección de destino efectiva.
+
+_Bne $rt, $offset._
+
+**Lb** : Carga un byte de la memoria como un valor con signo. 
+El contenido del byte de 8 bits en la ubicación de memoria especificada se carga, con signo, y se coloca en _rt_. El _offset_ de 16 bits se añade al contenido de la base para formar la dirección efectiva.
+
+_Lb $rt, $offset._
+
+
+***
+
+### Tipo J
+
+
+**J** : Esta instrucción es Jump, salto. Los 28 bits de la dirección del objetivo es el campo _instr_index_ desplazado a la izquierda 2 bits. Los restantes bits son los correspondientes a la dirección de la instrucción.
+Salta a la dirección de destino efectiva. Antes de ejecutar el salto ejecuta la instrucción que sigue al salto.
+
+_J target._
+
+**Jr** : Jump register, registro de saltos. Esta instrucción salta a la dirección correspondiente en _rs_. Y ejecuta la instrucción después del salto. 
+
+_Jr $rs._
 
 
