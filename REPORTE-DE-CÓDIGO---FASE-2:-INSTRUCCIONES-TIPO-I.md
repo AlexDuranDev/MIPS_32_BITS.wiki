@@ -39,8 +39,8 @@ Se realizarán las siguientes 7 operaciones:
 * Addi $0, $8, #10
 * Slti $0, $9, #10
 * Andi $0, $10, #10
-* Ori $0, $11, $10
-* Sw $0, $8, $0
-* Lw $0, $12, $0
-* Beq $0, $0, $65520
+* Ori $0, $11, #10
+* Sw $0, $8, #0
+* Lw $0, $12, #0
+* Beq $0, $0, #65520
 
