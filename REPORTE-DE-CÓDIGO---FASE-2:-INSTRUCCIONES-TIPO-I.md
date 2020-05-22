@@ -32,3 +32,15 @@ El branch se usa en la instrucción BEQ, el cual funciona con una AND, el contro
 
 ![Branch](https://user-images.githubusercontent.com/64850621/82631778-fe8c0400-9bbb-11ea-9eef-b33e41335ad7.png)
 
+### Pruebas del funcionamiento de la primera fase:
+Una vez realizados algunos cambios a los módulos necesarios para llevar a cabo la ejecución de las instrucciones tipo I. Se procedió a verificar que nuestro MIPS fuera capaz de ejecutar las siguientes instrucciones.
+
+Se realizarán las siguientes 7 operaciones:
+* Addi $0, $8, #10
+* Slti $0, $9, #10
+* Andi $0, $10, #10
+* Ori $0, $11, $10
+* Sw $0, $8, $0
+* Lw $0, $12, $0
+* Beq $0, $0, $65520
+
