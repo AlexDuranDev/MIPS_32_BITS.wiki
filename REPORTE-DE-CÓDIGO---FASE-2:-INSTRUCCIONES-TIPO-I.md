@@ -7,3 +7,7 @@ Los modelos en el cual nos basaremos para llevar a cabo esta fase son las siguie
 
 Aquí se resaltan los módulos que se usan para ejecutar la instrucción Lw
 ![Lw](https://user-images.githubusercontent.com/64850621/82629708-29735980-9bb6-11ea-96cf-f51341228d28.png)
+
+Aquí se resaltan los módulos que se usan para ejecutar la instrucción Beq
+![Beq](https://user-images.githubusercontent.com/64850621/82629807-77885d00-9bb6-11ea-9b97-5f57a4c26943.png)
+
