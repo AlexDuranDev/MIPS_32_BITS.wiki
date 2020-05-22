@@ -53,3 +53,6 @@ Tal y como indicaba la instrucción sw $0, $8, #10. Se está guardando un 10 en
 el registro 0 de la memoria de datos. 
 
 ![Memoria](https://user-images.githubusercontent.com/64850621/82633057-c2f33900-9bbf-11ea-8a31-438135fe3d9e.png)
+
+RESULTADO DEL BRANCH
+Podemos observar como el Branch se activa en el ns 200 y finaliza en el 220. Esto porque realizó la comparación entre 0 y 0, activando el zero flag y de esta manera se activa la compuerta AND del Branch.
