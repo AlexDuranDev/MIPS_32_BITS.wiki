@@ -28,7 +28,7 @@ Esta recibe el resultado de la ALU en Dirección y El Read Data2 del BR en el Da
 ![Memoria de Datos](https://user-images.githubusercontent.com/64850621/82630932-cd123900-9bb9-11ea-91e5-cabea9e42e17.png)
 
 ### Branch
-El branch se usa en la instrucción BEQ, el cual funciona con una AND, la 
+El branch se usa en la instrucción BEQ, el cual funciona con una AND, el control le manda un 1 si es la instrucción BEQ en la primera entrada y en la otra si se activa el zeroflag (es decir si rs y rt son iguales). Y así cuando las dos entradas de la AND son 1 el branch se activa.
 
 ![Branch](https://user-images.githubusercontent.com/64850621/82631778-fe8c0400-9bbb-11ea-9eef-b33e41335ad7.png)
 
