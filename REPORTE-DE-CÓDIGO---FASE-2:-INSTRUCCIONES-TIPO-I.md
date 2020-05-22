@@ -51,3 +51,5 @@ resultados en el banco de registros:
 
 Tal y como indicaba la instrucción sw $0, $8, #10. Se está guardando un 10 en
 el registro 0 de la memoria de datos. 
+
+![Memoria](https://user-images.githubusercontent.com/64850621/82633057-c2f33900-9bbf-11ea-8a31-438135fe3d9e.png)
