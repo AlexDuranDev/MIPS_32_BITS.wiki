@@ -22,7 +22,13 @@ Se cambió el ALUOp de 2 a 3 bits para poder hacer uso de más instrucciones. En
 
 ![AluOp2](https://user-images.githubusercontent.com/64850621/82630651-f1214a80-9bb8-11ea-9f31-142078ba5b4d.png)
 
-## Memoria de Datos
+### Memoria de Datos
 Esta recibe el resultado de la ALU en Dirección y El Read Data2 del BR en el Dato a Escribir. La memoria de datos Lee o Escribe según como le indique el Control, esta no puede hacer ambas al mismo tiempo como en Banco de Registros. En la instrucción Lw Lee y en la Sw Escribe.
 
 ![Memoria de Datos](https://user-images.githubusercontent.com/64850621/82630932-cd123900-9bb9-11ea-91e5-cabea9e42e17.png)
+
+### Branch
+El branch se usa en la instrucción BEQ, el cual funciona con una AND, la 
+
+![Branch](https://user-images.githubusercontent.com/64850621/82631778-fe8c0400-9bbb-11ea-9eef-b33e41335ad7.png)
+
