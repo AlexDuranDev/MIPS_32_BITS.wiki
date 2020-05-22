@@ -61,4 +61,4 @@ Podemos observar como el Branch se activa en el ns 200 y finaliza en el 220. Est
 
 Al ejecutarse el Branch, saltamos a la primera instrucción
 
-
+![BranchTB2](https://user-images.githubusercontent.com/64850621/82633375-8f64de80-9bc0-11ea-83bc-f730953a18a5.png)
