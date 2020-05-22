@@ -47,7 +47,7 @@ Se realizarán las siguientes 7 operaciones:
 Tras la ejecución de las instrucciones, se guardaron los siguientes
 resultados en el banco de registros:
 
-
+![BR](https://user-images.githubusercontent.com/64850621/82632970-7f003400-9bbf-11ea-8a25-e5dc1ec41a95.png)
 
 Tal y como indicaba la instrucción sw $0, $8, #10. Se está guardando un 10 en
 el registro 0 de la memoria de datos. 
