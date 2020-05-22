@@ -22,3 +22,7 @@ Se cambió el ALUOp de 2 a 3 bits para poder hacer uso de más instrucciones. En
 
 ![AluOp2](https://user-images.githubusercontent.com/64850621/82630651-f1214a80-9bb8-11ea-9f31-142078ba5b4d.png)
 
+## Memoria de Datos
+
+
+![Memoria de Datos](https://user-images.githubusercontent.com/64850621/82630932-cd123900-9bb9-11ea-91e5-cabea9e42e17.png)
