@@ -56,3 +56,9 @@ el registro 0 de la memoria de datos.
 
 RESULTADO DEL BRANCH
 Podemos observar como el Branch se activa en el ns 200 y finaliza en el 220. Esto porque realizó la comparación entre 0 y 0, activando el zero flag y de esta manera se activa la compuerta AND del Branch.
+
+![BranchTB](https://user-images.githubusercontent.com/64850621/82633262-4745bc00-9bc0-11ea-85d2-f5aa7a9df648.png)
+
+Al ejecutarse el Branch, saltamos a la primera instrucción
+
+
