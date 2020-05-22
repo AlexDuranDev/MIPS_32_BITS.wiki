@@ -44,3 +44,6 @@ Se realizarán las siguientes 7 operaciones:
 * Lw $0, $12, #0
 * Beq $0, $0, #65520
 
+Tras la ejecución de las instrucciones, se guardaron los siguientes
+resultados en el banco de registros:
+
