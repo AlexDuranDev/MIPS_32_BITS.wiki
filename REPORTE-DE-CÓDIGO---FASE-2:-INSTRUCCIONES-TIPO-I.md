@@ -32,7 +32,7 @@ El branch se usa en la instrucción BEQ, el cual funciona con una AND, el contro
 
 ![Branch](https://user-images.githubusercontent.com/64850621/82631778-fe8c0400-9bbb-11ea-9eef-b33e41335ad7.png)
 
-### Pruebas del funcionamiento de la primera fase:
+### Pruebas del funcionamiento de la segunda fase:
 Una vez realizados algunos cambios a los módulos necesarios para llevar a cabo la ejecución de las instrucciones tipo I. Se procedió a verificar que nuestro MIPS fuera capaz de ejecutar las siguientes instrucciones.
 
 Se realizarán las siguientes 7 operaciones:
