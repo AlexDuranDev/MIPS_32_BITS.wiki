@@ -17,3 +17,8 @@ Se agregaron más Opcodes a la unidad de control para que se puedan ejecutar má
 
 ![Unidad de Control2](https://user-images.githubusercontent.com/64850621/82630086-4eb49780-9bb7-11ea-90b6-b6649f83381f.png)
 
+### El Control de la ALU
+Se cambió el ALUOp de 2 a 3 bits para poder hacer uso de mas instrucciones
+
+![AluOp2](https://user-images.githubusercontent.com/64850621/82630413-385b0b80-9bb8-11ea-9da4-3491246ba901.png)
+
