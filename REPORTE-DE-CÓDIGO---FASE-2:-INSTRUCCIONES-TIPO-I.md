@@ -4,3 +4,6 @@
 El objetivo de esta fase es lograr implementar los módulos del MIPS necesarios para poder llevar a cabo la ejecución de las instrucciones de Tipo I. En la fase anterior implementamos todos los módulos, solo faltaría adecuarlos para ejecutar instrucciones tipo I.
 
 Los modelos en el cual nos basaremos para llevar a cabo esta fase son las siguientes imágenes: 
+
+Aquí se resaltan los módulos que se usan para ejecutar la instrucción Lw
+![Lw](https://user-images.githubusercontent.com/64850621/82629708-29735980-9bb6-11ea-96cf-f51341228d28.png)
