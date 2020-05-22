@@ -47,3 +47,7 @@ Se realizarán las siguientes 7 operaciones:
 Tras la ejecución de las instrucciones, se guardaron los siguientes
 resultados en el banco de registros:
 
+
+
+Tal y como indicaba la instrucción sw $0, $8, #10. Se está guardando un 10 en
+el registro 0 de la memoria de datos. 
