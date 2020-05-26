@@ -27,4 +27,16 @@ Se agregó la instrucción J al Control en donde no importa lo que tenga en las 
 
 ![Unidad de Control_J](https://user-images.githubusercontent.com/64850621/82920180-9a12d100-9f3c-11ea-8969-7214cd8f89cd.png)
 
+### Pruebas del funcionamiento de la tercera fase:
+Una vez realizados los módulos necesarios para llevar a cabo la ejecución de las instrucciones tipo J. Se procedió a verificar que funcionara.
 
+Se realizarán las siguientes 7 operaciones:
+* Addi $8, $0, #1337
+* J 12
+* Addi $8, $8, #-724
+* J 18
+* Addi $8, $8, #-7
+* J 6
+* Sw $8, $0, 
+
+Se esperan los siguientes resultados:
