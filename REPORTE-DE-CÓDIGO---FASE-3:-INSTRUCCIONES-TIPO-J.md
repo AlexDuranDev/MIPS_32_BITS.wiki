@@ -7,3 +7,7 @@ El modelo en el cual nos basaremos para llevar a cabo esta fase es la siguiente 
 ![J](https://user-images.githubusercontent.com/64850621/82911340-63838900-9f31-11ea-9f10-fa44f7742ff3.png)
 
 ## DESARROLLO
+### Shift Left 2
+Este módulo ya se había agregado anteriormente, que hace un recorrimiento de dos bits a la izquierda , solo que en esta ocasión la entrada es de 26 bits y como salida 28 bits una vez hecho el recorrimiento.
+
+![Shift Left 2](https://user-images.githubusercontent.com/64850621/82914537-4355c900-9f35-11ea-9ec6-03a60bcc9b5c.png)
