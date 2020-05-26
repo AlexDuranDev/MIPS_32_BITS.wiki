@@ -22,4 +22,9 @@ Para esta fase también agregamos otro Mux el cuál tiene como señal del contro
 
 ![Mux_Jump](https://user-images.githubusercontent.com/64850621/82917614-4357c800-9f39-11ea-9261-ec4ebfa51e5d.png)
 
+### Unidad de Control
+Se agregó la instrucción J al Control en donde no importa lo que tenga en las señales, solo el Jump debe 1 para poder realizar esta instrucción.
+
+![Unidad de Control_J](https://user-images.githubusercontent.com/64850621/82920180-9a12d100-9f3c-11ea-8969-7214cd8f89cd.png)
+
 
