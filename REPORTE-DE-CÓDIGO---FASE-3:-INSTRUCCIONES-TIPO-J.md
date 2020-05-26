@@ -11,3 +11,9 @@ El modelo en el cual nos basaremos para llevar a cabo esta fase es la siguiente 
 Este módulo ya se había agregado anteriormente, que hace un recorrimiento de dos bits a la izquierda, solo que en esta ocasión la entrada es de 26 bits y como salida 28 bits una vez hecho el recorrimiento.
 
 ![Shift Left 2](https://user-images.githubusercontent.com/64850621/82914537-4355c900-9f35-11ea-9ec6-03a60bcc9b5c.png)
+
+### Concatenación
+Se concatenó la instrucción [27:0] y el PC + 4 [31_28]
+
+![Concatenación](https://user-images.githubusercontent.com/64850621/82916123-3d60e780-9f37-11ea-8444-15a52ec4c0a0.png)
+
