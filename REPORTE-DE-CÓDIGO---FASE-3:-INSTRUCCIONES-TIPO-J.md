@@ -13,7 +13,7 @@ Este módulo ya se había agregado anteriormente, que hace un recorrimiento de d
 ![Shift Left 2](https://user-images.githubusercontent.com/64850621/82914537-4355c900-9f35-11ea-9ec6-03a60bcc9b5c.png)
 
 ### Concatenación
-Se concatenó la instrucción [27:0] y el PC + 4 [31_28]
+Se concatenó la instrucción [27:0] y el PC + 4 [31_28] dentro del Buffer 2
 
 ![Concatenación](https://user-images.githubusercontent.com/64850621/82916123-3d60e780-9f37-11ea-8444-15a52ec4c0a0.png)
 
