@@ -17,3 +17,9 @@ Se concatenó la instrucción [27:0] y el PC + 4 [31_28] dentro del Buffer 2
 
 ![Concatenación](https://user-images.githubusercontent.com/64850621/82916123-3d60e780-9f37-11ea-8444-15a52ec4c0a0.png)
 
+### Mux
+Para esta fase también agregamos otro Mux el cuál tiene como señal del control Jump, que este indica si se va a realizar la instrucción J o no
+
+![Mux_Jump](https://user-images.githubusercontent.com/64850621/82917614-4357c800-9f39-11ea-9261-ec4ebfa51e5d.png)
+
+
