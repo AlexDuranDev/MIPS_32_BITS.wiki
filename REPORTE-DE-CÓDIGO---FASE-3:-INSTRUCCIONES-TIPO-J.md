@@ -1,3 +1,26 @@
+# INSTRUCCIONES TIPO J
+
+Esta tercer fase se centra en las instrucciones de tipo J, es decir, las instrucciones de bifurcación, mejor conocidas como salto, o "Jump" es por esto mismo que se les denomina "Instrucciones de tipo J". 
+ 
+### ¿Qué es una bifurcación? 
+Una bifurcación se puede ver como un salto incondicional, es decir, la instrucción obliga a la máquina a seguir siempre el salto. Para distinguir entre saltos condicionales e incondicionales, el nombre MIPS para este tipo de instrucción es jump.
+
+![instruccion j](https://user-images.githubusercontent.com/64851227/82961790-fa793100-9f83-11ea-92a5-54ed46a5cbf9.png)
+
+La instrucción de bifurcación jump es de tipo J y su modo de direccionamiento es **pseudo- directo**.
+
+Muchos lenguajes de programación tienen una sentencia alternativa _case_ o _switch_, que permite al programador seleccionar entre las alternativas, dependiendo de un único valor.
+
+Una forma de realizar _switch_ es a través de una secuencia de pruebas condicionales, convirtiendo la sentencia _switch_ en una cadena de sentencias if-then-else. Estas alternativas muchas veces son codificadas como una tabla de direcciones, llamada **tabla de direcciones de saltos**, para que el programa solo necesite acceder a la tabla y luego saltar a la secuencia adecuada. 
+
+Para permitir este tipo de funcion, MIPS incluye una instrucción denominada _jump register_ _(jr)_, que significa un salto incondicional a la dirección especificada en el registro.  
+
+
+![instruccion jump](https://user-images.githubusercontent.com/64851227/82962610-4d53e800-9f86-11ea-8a73-2844cb0f29c0.png)
+
+
+
+
 
 ***
 ## OBJETIVO
