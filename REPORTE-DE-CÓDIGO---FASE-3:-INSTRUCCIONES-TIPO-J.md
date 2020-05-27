@@ -71,9 +71,7 @@ Se obtuvieron los siguientes resultados en la simulación wave
 
 ![Resultado Fase 3 wave](https://user-images.githubusercontent.com/64850621/83076672-96b23f00-a03b-11ea-9d4c-e5653eaf01ca.png)
 
+Además de obtener la simulación esperada, se guardó correctamente el valor indicado en la memoria de datos.
 
-
-
-
-***
+![Resultado Fase 3 Memoria](https://user-images.githubusercontent.com/64850621/83076894-fe688a00-a03b-11ea-87d2-c680edb43048.png)
 
