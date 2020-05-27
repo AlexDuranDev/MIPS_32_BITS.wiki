@@ -15,4 +15,10 @@ Viéndolo de una manera más sencilla: (Visualizando el arreglo como una lista) 
 
 ![burbuja](https://user-images.githubusercontent.com/64851227/82972224-1b4c8100-9f9a-11ea-99bd-d1472504415a.png)
 
-Es un método que funciona bien, sin embargo, tiene un gran defecto, y es que hay ocasiones en las que los números están en su posición correcta, pero al comparar uno con otro se mueven para dejar pasar a un numero de una posición mas baja o mayor, haciendo que el numero que estaba en su posición se mueva y se tenga que comparar todo el arreglo de nueva cuenta. 
+Es un método que funciona bien, sin embargo, tiene un gran defecto, y es que hay ocasiones en las que los números están en su posición correcta, pero al comparar uno con otro se mueven para dejar pasar a un numero de una posición mas baja o mayor, haciendo que el numero que estaba en su posición se mueva y se tenga que comparar todo el arreglo de nueva cuenta.
+
+## Programa en Ensamblador
+
+Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones MIPS. Primero agregamos las instrucciones para realizar el algoritmo y quedó de la siguiente manera.
+
+ 
