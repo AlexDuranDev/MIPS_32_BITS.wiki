@@ -67,6 +67,7 @@ Se esperan los siguientes resultados:
 ![ResultadoFase3](https://user-images.githubusercontent.com/64850621/83074238-76808100-a037-11ea-8afd-789fb55c7c94.png)
 
 RESULTADOS OBTENIDOS:
+
 Se obtuvieron los siguientes resultados en la simulación wave
 
 ![Resultado Fase 3 wave](https://user-images.githubusercontent.com/64850621/83076672-96b23f00-a03b-11ea-9d4c-e5653eaf01ca.png)
