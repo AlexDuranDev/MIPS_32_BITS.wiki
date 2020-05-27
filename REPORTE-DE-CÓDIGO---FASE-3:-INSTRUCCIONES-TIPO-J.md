@@ -63,3 +63,17 @@ Se realizarán las siguientes 7 operaciones:
 * Sw $8, $0, 
 
 Se esperan los siguientes resultados:
+
+
+
+
+
+
+***
+
+## Diagrama de flujo del algoritmo a implementar (Método burbuja) 
+![MetodoBurbuja](https://user-images.githubusercontent.com/64851227/82964817-05d05a80-9f8c-11ea-9e50-ed80aa870a27.png)
+
+
+
+
