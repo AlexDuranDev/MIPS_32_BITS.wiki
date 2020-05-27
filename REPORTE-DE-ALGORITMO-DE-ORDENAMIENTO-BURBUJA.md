@@ -22,7 +22,9 @@ Es un método que funciona bien, sin embargo, tiene un gran defecto, y es que ha
 Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones que hace nuestro procesador MIPS. El algoritmo quedó de la siguiente manera:
 
 ORDENAMIENTO BURBUJA ENSAMBLADOR
+
 --000 00000000 nop $0, $0, $0
+
 --004 0080F820 add $31, $4, $0
 --008 00000000 nop $0, $0, $0
 --00c 0000F020‬ add $30, $0, $0
