@@ -64,6 +64,8 @@ Se realizarán las siguientes 7 operaciones:
 
 Se esperan los siguientes resultados:
 
+![ResultadoFase3](https://user-images.githubusercontent.com/64850621/83074238-76808100-a037-11ea-8afd-789fb55c7c94.png)
+
 
 
 
