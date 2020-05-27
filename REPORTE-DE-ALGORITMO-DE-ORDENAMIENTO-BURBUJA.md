@@ -19,6 +19,6 @@ Es un método que funciona bien, sin embargo, tiene un gran defecto, y es que ha
 
 ## Programa en Ensamblador
 
-Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones MIPS. Primero agregamos las instrucciones para realizar el algoritmo y quedó de la siguiente manera.
+Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones MIPS. Lo primero que hicimos fue agregar las instrucciones en formato MIPS que servirían para realizar el algoritmo y quedó de la siguiente manera.
 
  
