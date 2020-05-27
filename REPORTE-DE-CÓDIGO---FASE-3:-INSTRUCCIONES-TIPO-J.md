@@ -49,7 +49,7 @@ Para esta fase también agregamos otro Mux el cuál tiene como señal del contro
 Se agregó la instrucción J al Control en donde no importa lo que tenga en las señales, solo el Jump debe 1 para poder realizar esta instrucción.
 
 ![Unidad de Control_J](https://user-images.githubusercontent.com/64850621/82920180-9a12d100-9f3c-11ea-8969-7214cd8f89cd.png)
-
+***
 ### Pruebas del funcionamiento de la tercera fase:
 Una vez realizados los módulos necesarios para llevar a cabo la ejecución de las instrucciones tipo J. Se procedió a verificar que funcionara.
 
