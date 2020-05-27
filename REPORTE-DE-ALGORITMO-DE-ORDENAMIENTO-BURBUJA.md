@@ -19,6 +19,45 @@ Es un método que funciona bien, sin embargo, tiene un gran defecto, y es que ha
 
 ## Programa en Ensamblador
 
-Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones MIPS. Lo primero que hicimos fue agregar las instrucciones en formato MIPS que servirían para realizar el algoritmo y quedó de la siguiente manera.
+Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones que hace nuestro procesador MIPS. El algoritmo quedó de la siguiente manera:
+
+ORDENAMIENTO BURBUJA ENSAMBLADOR
+--000 00000000 nop $0, $0, $0
+--004 0080F820 add $31, $4, $0
+--008 00000000 nop $0, $0, $0
+--00c 0000F020‬ add $30, $0, $0
+--
+--010 00000000 nop $0, $0, $0
+--014 8FCD0000‬ lw $30, $13
+--018 00000000 nop $0, $0, $0
+--01c 03C1E020 add $28, $30, $1
+--
+--020 00000000 nop $0, $0, $0
+--024 8F8E0000‬ lw $28, $14, 
+--028 00000000 nop $0, $0, $0
+--02c 01CD302A‬ slt $6, $14, $13
+--
+--030 00000000 nop $0, $0, $0
+--034 10C00003‬ beq $6, $0, #3
+--038 AFCE0000‬ sw $30, $14
+--03c 00000000 nop $0, $0, $0
+--
+--040 AF8D0000‬ sw $28, $13 
+--044 00000000 nop $0, $0, $0
+--048 00000000 nop $0, $0, $0
+--04c 00000000 nop $0, $0, $0
+--
+--050 23DE0001‬ add $30, $30, $1
+--054 00000000 nop $0, $0, $0
+--058 03DF302A‬ slt $6, $30, $31
+--05c 00000000 nop $0, $0, $0
+--
+--060 10C1FFEC‬ beq $6, $1, #-20
+--064 03E1F822‬ sub $31, $31, $1
+--068 001F302A‬ slt $6, $0, $31
+--06c 10C1FFE7‬ beq $6, $1, #-25
+--
+--070 00BE7822‬ sub $15, $5, $30
+--074 00000000 nop $0, $0, $0
 
  
