@@ -19,7 +19,8 @@ Es un método que funciona bien, sin embargo, tiene un gran defecto, y es que ha
 
 ## Programa en Ensamblador
 
-Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones que hace nuestro procesador MIPS. El algoritmo quedó de la siguiente manera:
+Después de analizar como funciona el ordenamiento burbuja procedimos a hacer el algoritmo en ensamblador utilizando las instrucciones que hace nuestro procesador MIPS. Lo que hace nuestro algoritmo es ordenar las primeras 5 posiciones de la Memoria de Datos usando el método burbuja. 
+El algoritmo quedó de la siguiente manera:
 
 ORDENAMIENTO BURBUJA ENSAMBLADOR
 
@@ -96,4 +97,5 @@ ORDENAMIENTO BURBUJA ENSAMBLADOR
 
 --074 00000000 nop $0, $0, $0
 
- 
+### Pruebas de su Funcionamiento
+Para saber si nuestro algoritmo funciona precargamos nuestra memoria de datos en las primeras 5 posiciones con números desordenados
