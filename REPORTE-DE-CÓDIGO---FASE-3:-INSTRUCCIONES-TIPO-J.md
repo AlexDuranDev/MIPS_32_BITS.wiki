@@ -62,7 +62,7 @@ Se realizarán las siguientes 7 operaciones:
 * J 6
 * Sw $8, $0, 
 
-Se esperan los siguientes resultados:
+####Se esperan los siguientes resultados:
 
 
 
