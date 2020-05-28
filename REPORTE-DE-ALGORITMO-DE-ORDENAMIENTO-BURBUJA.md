@@ -104,7 +104,7 @@ Después con una instrucción beq compara lo que hay en el registro 6 y en el 0 
 ![Wave2](https://user-images.githubusercontent.com/64850621/83096687-f6c0d980-a06b-11ea-9fd2-090d9fff40b2.png)
 
 En la siguiente imagen el algoritmo vuelve a repetir las instrucciones pasadas saca j y lo guarda en $13, saca j+1 y lo guarda en $14 (cuadros rojos).
-Después compara con stl si j+1<j (cuadros morados) y en este caso no se cumple, por ello guarda un 0 en $6 (cuadro amarillo),
+Después compara con stl si j+1<j, en este caso 3<1 (cuadros morados) y en este caso no se cumple, por ello guarda un 0 en $6 (cuadro amarillo),
 Después con la instrucción beq compara $6 y $0 y como en este caso son iguales hace un salto (cuadros verdes) para no hacer las instrucciones sw ya que j+1 no es menor que j, en este caso 15<3 no se cumple.
 
 ![Wave3](https://user-images.githubusercontent.com/64850621/83097898-d21a3100-a06e-11ea-845b-78bf64c90e87.png)
