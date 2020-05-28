@@ -34,7 +34,7 @@ Una vez tenemos nuestra cadena de 32 bits, tenemos que separar cada 8 bits la ca
 
 Aquí tenemos nuestro archivo de instrucciones, una vez guardado en la misma ubicación de nuestro script podemos proceder a ejecutarlo.
 
---Imagen
+![AB 1](https://user-images.githubusercontent.com/64850245/83096538-874aea00-a06b-11ea-9cbd-0f33b87cae19.png)
 
 Con fines ilustrativos, el script desplegará en consola las instrucciones que se están traduciendo a binario. Tras cada enter del teclado, el script traduce la siguiente instrucción.
 
