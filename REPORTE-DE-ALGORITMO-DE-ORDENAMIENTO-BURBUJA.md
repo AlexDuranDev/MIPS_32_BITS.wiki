@@ -96,7 +96,10 @@ ORDENAMIENTO BURBUJA ENSAMBLADOR
 --070 00BE7822‬ sub $15, $5, $30
 
 --074 00000000 nop $0, $0, $0
-
+### Explicación de su Funcionamiento
+Con la instrucción lw saca el valor de j de la Memoria de Datos y lo guarda en el registro 13, con otra lw saca j+1 y lo guarda en el registro 14 (cuadros rojos en la imagen).
+Una vez guardados j en $13 y j+1 en $14 con la instrucción stl compara si j+1<j (cuadros morados) y si esta se cumple se guarda un uno en el registro 6 (cuadro amarillo).
+Después con una instrucción beq compara lo que hay en el registro 6 y en el 0 y como en este caso son distintos no se hace el salto (cuadros verdes) y continua 
 ### Pruebas de su Funcionamiento
 Para saber si nuestro algoritmo funciona precargamos nuestra memoria de datos en las primeras 5 posiciones con números desordenados
 
