@@ -38,7 +38,7 @@ Aquí tenemos nuestro archivo de instrucciones, una vez guardado en la misma ubi
 
 Con fines ilustrativos, el script desplegará en consola las instrucciones que se están traduciendo a binario. Tras cada enter del teclado, el script traduce la siguiente instrucción.
 
---Imagen
+![AB 2](https://user-images.githubusercontent.com/64850245/83096735-11934e00-a06c-11ea-8cbb-45f4b326280c.png)
 
 Una vez traducidas todas las instrucciones, se habrá creado un archivo .txt o .mem según modifique el código del script, con las instrucciones en binario, listas para ser usadas en la memoria de instrucciones del MIPS.
 
