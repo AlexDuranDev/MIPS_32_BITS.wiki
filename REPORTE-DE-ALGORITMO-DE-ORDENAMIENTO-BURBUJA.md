@@ -107,6 +107,8 @@ En la siguiente imagen el algoritmo vuelve a repetir las instrucciones pasadas s
 Después compara con stl si j+1<j (cuadros morados) y en este caso no se cumple, por ello guarda un 0 en $6 (cuadro amarillo),
 Después con la instrucción beq compara $6 y $0 y como en este caso son iguales hace un salto (cuadros verdes) para no hacer las instrucciones sw ya que j+1 no es menor que j, en este caso 15<3 no se cumple.
 
+
+
 ### Pruebas de su Funcionamiento
 Para saber si nuestro algoritmo funciona precargamos nuestra memoria de datos en las primeras 5 posiciones con números desordenados
 
