@@ -101,7 +101,7 @@ Con la instrucción lw saca el valor de j de la Memoria de Datos y lo guarda en 
 Una vez guardados j en $13 y j+1 en $14 con la instrucción stl compara si j+1<j (cuadros morados) y si esta se cumple se guarda un uno en el registro 6 (cuadro amarillo).
 Después con una instrucción beq compara lo que hay en el registro 6 y en el 0 y como en este caso son distintos no se hace el salto (cuadros verdes) y continua con la siguiente instrucción, usando dos sw guarda j en la posición 0 y j+1 en la posición 1 (cuadros naranjas).
 
-![Wave2](https://user-images.githubusercontent.com/64850621/83096367-13104680-a06b-11ea-8ae2-eee7479ea969.png)
+![Wave2](https://user-images.githubusercontent.com/64850621/83096687-f6c0d980-a06b-11ea-9fd2-090d9fff40b2.png)
 
 ### Pruebas de su Funcionamiento
 Para saber si nuestro algoritmo funciona precargamos nuestra memoria de datos en las primeras 5 posiciones con números desordenados
