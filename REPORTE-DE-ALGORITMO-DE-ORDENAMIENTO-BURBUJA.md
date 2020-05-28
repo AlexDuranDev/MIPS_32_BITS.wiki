@@ -102,6 +102,6 @@ Para saber si nuestro algoritmo funciona precargamos nuestra memoria de datos en
 
 ![Memoria de Datos OB](https://user-images.githubusercontent.com/64850621/83093924-0a694180-a066-11ea-82a0-9294d02184fb.png)
 
-Al momento de hacer la simulación se obtienen los resultados deseados y se ordenan los datos en la Memoria de Datos.
+Al momento de hacer la simulación se obtienen los resultados deseados y se ordenan los números en la Memoria de Datos.
 
 ![Memoria de Datos OB Ordenados](https://user-images.githubusercontent.com/64850621/83094069-69c75180-a066-11ea-9d2c-699fd9db84a1.png)
