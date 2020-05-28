@@ -45,4 +45,5 @@ Una vez traducidas todas las instrucciones, se habrá creado un archivo .txt o .
 ![AB 3](https://user-images.githubusercontent.com/64850245/83096853-58814380-a06c-11ea-9047-9a93ba177226.png)
 
 
-
+## Conclusiónes:
+El poder haber trabajado en el desarrollo de este decodificador, me permitió retomar Python y poder hacer algo que está muy relacionado con materias próximas como lo son teoría de la computación o traductores de lenguaje. Creo que comprender como todo el código va siendo decodificado en diferentes niveles hasta llegar al nivel más bajo de entendimiento (el lenguaje máquina) nos abre las puertas  muchas formas de programar, ya que ahora no solo tenemos en mente que el programa jale, sino que sabemos o nos damos una idea de como se está comportando internamente nuestra computadora.
