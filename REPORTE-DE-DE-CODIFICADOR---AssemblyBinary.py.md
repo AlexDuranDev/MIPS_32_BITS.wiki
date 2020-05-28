@@ -42,7 +42,7 @@ Con fines ilustrativos, el script desplegará en consola las instrucciones que s
 
 Una vez traducidas todas las instrucciones, se habrá creado un archivo .txt o .mem según modifique el código del script, con las instrucciones en binario, listas para ser usadas en la memoria de instrucciones del MIPS.
 
---Imagen
+![AB 3](https://user-images.githubusercontent.com/64850245/83096853-58814380-a06c-11ea-9047-9a93ba177226.png)
 
 
 
