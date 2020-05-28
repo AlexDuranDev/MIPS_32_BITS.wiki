@@ -99,3 +99,7 @@ ORDENAMIENTO BURBUJA ENSAMBLADOR
 
 ### Pruebas de su Funcionamiento
 Para saber si nuestro algoritmo funciona precargamos nuestra memoria de datos en las primeras 5 posiciones con números desordenados
+
+![Memoria de Datos OB](https://user-images.githubusercontent.com/64850621/83093924-0a694180-a066-11ea-82a0-9294d02184fb.png)
+
+Al momento de hacer la simulación se obtienen los resultados deseados. 
