@@ -98,14 +98,14 @@ ORDENAMIENTO BURBUJA ENSAMBLADOR
 --074 00000000 nop $0, $0, $0
 ### Explicación de su Funcionamiento
 Con la instrucción lw saca el valor de j de la Memoria de Datos y lo guarda en el registro 13, con otra lw saca j+1 y lo guarda en el registro 14 (cuadros rojos en la imagen).
-Una vez guardados j en $13 y j+1 en $14 con la instrucción stl compara si j+1<j (cuadros morados) y si esta se cumple se guarda un 1 en el registro 6 (cuadro amarillo).
+Una vez guardados j en $13 y j+1 en $14 con la instrucción stl compara si j+1<j, en este caso 1<3 (cuadros morados) y como esta se cumple se guarda un 1 en el registro 6 (cuadro amarillo).
 Después con una instrucción beq compara lo que hay en el registro 6 y en el 0 y como en este caso son distintos no se hace el salto (cuadros verdes) y continua con la siguiente instrucción, usando dos sw guarda j en la posición 0 y j+1 en la posición 1 (cuadros naranjas).
 
 ![Wave2](https://user-images.githubusercontent.com/64850621/83096687-f6c0d980-a06b-11ea-9fd2-090d9fff40b2.png)
 
 En la siguiente imagen el algoritmo vuelve a repetir las instrucciones pasadas saca j y lo guarda en $13, saca j+1 y lo guarda en $14 (cuadros rojos).
-Después compara con stl si j+1<j, en este caso 3<1 (cuadros morados) y en este caso no se cumple, por ello guarda un 0 en $6 (cuadro amarillo),
-Después con la instrucción beq compara $6 y $0 y como en este caso son iguales hace un salto (cuadros verdes) para no hacer las instrucciones sw ya que j+1 no es menor que j, en este caso 15<3 no se cumple.
+Después compara con stl si j+1<j, en este caso 15<3 (cuadros morados) y en este caso no se cumple, por ello guarda un 0 en $6 (cuadro amarillo),
+Después con la instrucción beq compara $6 y $0 y como en este caso son iguales hace un salto (cuadros verdes) para no hacer las instrucciones sw ya que j+1 no es menor que j, en este caso 15<3 no se cumple y por eso no es necesario cambiarlos de posición.
 
 ![Wave3](https://user-images.githubusercontent.com/64850621/83097898-d21a3100-a06e-11ea-845b-78bf64c90e87.png)
 
